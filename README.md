@@ -17,6 +17,10 @@
 
 </div>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/arlingkin/arlingkin/output/terminal.gif" alt="Animated terminal listing my latest repositories" width="800" />
+</p>
+
 ---
 
 ## 👤 About
@@ -28,6 +32,19 @@
 | 🧠 **Learning** | JavaScript, CSS and HTML |
 | 👥 **Looking to** | Collaborate on modern website production |
 | 🎨 **Favorite color** | Blue 💙 |
+
+---
+
+## 🚀 Featured projects
+
+| Project | What it is | Stack | Demo |
+| :-- | :-- | :-- | :-: |
+| 📝 [**mdstudio**](https://github.com/arlingkin/mdstudio) | Markdown editor and previewer in the browser, with Drive sync | `JavaScript` | [↗](https://mdstudios.vercel.app) |
+| 🦀 [**Lontar**](https://github.com/arlingkin/Lontar) | Indonesian-language programming language with Rust-like syntax | `Rust` | [↗](https://arlingkin.github.io/Lontar/) |
+| 🌐 [**about**](https://github.com/arlingkin/about) | My personal site: learning to code without AI | `HTML` | [↗](https://arlingkin.vercel.app) |
+| 🗺️ [**Webmap**](https://github.com/arlingkin/Webmap) | Lightweight live world monitor on one map | `JavaScript` | [↗](https://websmap.vercel.app) |
+| 📊 [**DT**](https://github.com/arlingkin/DT) | Trading dashboard for market information | `HTML` | [↗](https://dashding.vercel.app) |
+| 📱 [**dalim**](https://github.com/arlingkin/dalim) | Android app that limits data usage | `Kotlin` | – |
 
 ---
 
@@ -44,6 +61,24 @@
 <a href="https://nextjs.org/docs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored-dark.svg" alt="NextJs" width="40" height="40" /></a>&nbsp;
 <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/firebase-colored.svg" alt="Firebase" width="40" height="40" /></a>&nbsp;
 <a href="https://supabase.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/supabase-colored.svg" alt="Supabase" width="40" height="40" /></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Rust-071433?style=for-the-badge&logo=rust&logoColor=d9ff59" alt="Rust" />
+  <img src="https://img.shields.io/badge/Kotlin-071433?style=for-the-badge&logo=kotlin&logoColor=8ee8ff" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Three.js-071433?style=for-the-badge&logo=threedotjs&logoColor=78a6ff" alt="Three.js" />
+  <img src="https://img.shields.io/badge/Vercel-071433?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+</p>
+
+---
+
+## 🐍 Contribution snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arlingkin/arlingkin/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/arlingkin/arlingkin/output/snake.svg" alt="Snake eating my green contribution squares" width="100%" />
+  </picture>
 </p>
 
 ---

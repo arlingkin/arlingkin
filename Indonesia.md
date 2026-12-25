@@ -16,6 +16,10 @@
 
 </div>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/arlingkin/arlingkin/output/terminal.gif" alt="Terminal animasi berisi repo terbaru saya" width="800" />
+</p>
+
 ---
 
 ## 👤 Tentang
@@ -27,6 +31,19 @@
 | 🧠 **Sedang belajar** | JavaScript, CSS, dan HTML |
 | 👥 **Ingin** | Berkolaborasi membuat website modern |
 | 🎨 **Warna favorit** | Biru 💙 |
+
+---
+
+## 🚀 Proyek unggulan
+
+| Proyek | Deskripsi | Stack | Demo |
+| :-- | :-- | :-- | :-: |
+| 📝 [**mdstudio**](https://github.com/arlingkin/mdstudio) | Editor dan previewer Markdown di browser, bisa sinkron Drive | `JavaScript` | [↗](https://mdstudios.vercel.app) |
+| 🦀 [**Lontar**](https://github.com/arlingkin/Lontar) | Bahasa pemrograman berbahasa Indonesia dengan sintaks mirip Rust | `Rust` | [↗](https://arlingkin.github.io/Lontar/) |
+| 🌐 [**about**](https://github.com/arlingkin/about) | Situs pribadi saya: belajar ngoding tanpa AI | `HTML` | [↗](https://arlingkin.vercel.app) |
+| 🗺️ [**Webmap**](https://github.com/arlingkin/Webmap) | Pantauan dunia ringan dan langsung di satu peta | `JavaScript` | [↗](https://websmap.vercel.app) |
+| 📊 [**DT**](https://github.com/arlingkin/DT) | Dashboard trading untuk informasi pasar | `HTML` | [↗](https://dashding.vercel.app) |
+| 📱 [**dalim**](https://github.com/arlingkin/dalim) | Aplikasi Android pembatas kuota data | `Kotlin` | – |
 
 ---
 
@@ -43,6 +60,24 @@
 <a href="https://nextjs.org/docs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored-dark.svg" alt="NextJs" width="40" height="40" /></a>&nbsp;
 <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/firebase-colored.svg" alt="Firebase" width="40" height="40" /></a>&nbsp;
 <a href="https://supabase.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/supabase-colored.svg" alt="Supabase" width="40" height="40" /></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Rust-071433?style=for-the-badge&logo=rust&logoColor=d9ff59" alt="Rust" />
+  <img src="https://img.shields.io/badge/Kotlin-071433?style=for-the-badge&logo=kotlin&logoColor=8ee8ff" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Three.js-071433?style=for-the-badge&logo=threedotjs&logoColor=78a6ff" alt="Three.js" />
+  <img src="https://img.shields.io/badge/Vercel-071433?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+</p>
+
+---
+
+## 🐍 Ular kontribusi
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arlingkin/arlingkin/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/arlingkin/arlingkin/output/snake.svg" alt="Ular memakan kotak kontribusi hijau saya" width="100%" />
+  </picture>
 </p>
 
 ---
