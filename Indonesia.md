@@ -43,19 +43,24 @@
 
 <div align="center">
 
-| Proyek | Deskripsi | Stack | Demo |
-| :-- | :-- | :-: | :-: |
-| [**mdstudio**](https://github.com/arlingkin/mdstudio) | Interpreter, editor, dan previewer Markdown dengan sinkron Drive | `JavaScript` | [Buka](https://mdstudios.vercel.app) |
-| [**Lontar**](https://github.com/arlingkin/Lontar) | Bahasa pemrograman berbahasa Indonesia dengan sintaks mirip Rust | `Rust` | [Buka](https://arlingkin.github.io/Lontar/) |
-| [**about**](https://github.com/arlingkin/about) | Situs pribadi saya: belajar ngoding tanpa AI | `HTML` | [Buka](https://arlingkin.vercel.app) |
-| [**Webmap**](https://github.com/arlingkin/Webmap) | Pantauan dunia ringan dan langsung di satu peta | `JavaScript` | [Buka](https://websmap.vercel.app) |
-| [**DT**](https://github.com/arlingkin/DT) | Dashboard trading untuk informasi pasar | `HTML` | [Buka](https://dashding.vercel.app) |
-| [**dalim**](https://github.com/arlingkin/dalim) | Aplikasi Android pembatas kuota data | `Kotlin` | – |
-| [**androidapp**](https://github.com/arlingkin/androidapp) | Latihan membuat APK Android utuh | `Kotlin` | – |
-| [**Snake-game**](https://github.com/arlingkin/Snake-game) | Snake retro klasik dengan sentuhan modern | `HTML` | – |
-| [**snake-matrix**](https://github.com/arlingkin/snake-matrix) | Snake retro bergaya hacker | `HTML` | – |
-| [**prompting**](https://github.com/arlingkin/prompting) | Kumpulan prompt untuk AI | `Markdown` | – |
-| [**masak**](https://github.com/arlingkin/masak) | Panduan memasak | `Markdown` | – |
+<!-- PROJECTS:START -->
+
+| Proyek | Deskripsi | Stack | Aktivitas terakhir | Demo |
+| :-- | :-- | :-: | :-: | :-: |
+| [**about**](https://github.com/arlingkin/about) | Situs pribadi saya: belajar ngoding tanpa AI | `HTML` | 2026-12-22 | [Buka](https://arlingkin.vercel.app) |
+| [**mdstudio**](https://github.com/arlingkin/mdstudio) | Interpreter, editor, dan previewer Markdown dengan sinkron Drive | `JavaScript` | 2026-12-22 | [Buka](https://mdstudios.vercel.app) |
+| [**Snake-game**](https://github.com/arlingkin/Snake-game) | Snake retro klasik dengan sentuhan modern | `HTML` | 2026-12-21 | - |
+| [**prompting**](https://github.com/arlingkin/prompting) | Kumpulan prompt untuk AI | `Markdown` | 2026-12-21 | - |
+| [**Lontar**](https://github.com/arlingkin/Lontar) | Bahasa pemrograman berbahasa Indonesia dengan sintaks mirip Rust | `Rust` | 2026-12-20 | [Buka](https://arlingkin.github.io/Lontar/) |
+| [**masak**](https://github.com/arlingkin/masak) | Panduan memasak | `Markdown` | 2026-12-09 | - |
+| [**DT**](https://github.com/arlingkin/DT) | Dashboard trading untuk informasi pasar | `HTML` | 2026-12-05 | [Buka](https://dashding.vercel.app) |
+| [**dalim**](https://github.com/arlingkin/dalim) | Aplikasi Android pembatas kuota data | `Kotlin` | 2026-11-09 | - |
+| [**Webmap**](https://github.com/arlingkin/Webmap) | Pantauan dunia ringan dan langsung di satu peta | `JavaScript` | 2026-11-07 | [Buka](https://websmap.vercel.app) |
+| [**androidapp**](https://github.com/arlingkin/androidapp) | Latihan membuat APK Android utuh | `Kotlin` | 2026-10-13 | - |
+| [**snake-matrix**](https://github.com/arlingkin/snake-matrix) | Snake retro bergaya hacker | `HTML` | 2026-10-13 | - |
+| [**a**](https://github.com/arlingkin/a) | The thing | `CSS` | 2026-09-12 | - |
+
+<!-- PROJECTS:END -->
 
 </div>
 

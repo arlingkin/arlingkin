@@ -1,5 +1,6 @@
-# Builds the contribution snake and terminal GIF, then publishes them to the
-# `output` branch (replaced on every run) so main gets no daily binary commits.
+# Builds the contribution snake and terminal GIF and publishes them to the
+# `output` branch (replaced on every run). main only gets a commit when the
+# generated project tables change.
 name: Profile art
 
 on:
@@ -14,6 +15,10 @@ on:
 
 permissions:
   contents: write
+
+concurrency:
+  group: profile-art
+  cancel-in-progress: true
 
 jobs:
   build:
@@ -30,13 +35,21 @@ jobs:
             dist/snake.svg?color_snake=#2f6bff&color_dots=#ebedf0,#9be9a8,#40c463,#30a14e,#216e39
             dist/snake-dark.svg?color_snake=#d9ff59&color_dots=#161b22,#0e4429,#006d32,#26a641,#39d353
 
-      - name: Terminal GIF
+      - name: Terminal GIF and project tables
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq python3-pil fonts-dejavu-core
           /usr/bin/python3 .github/scripts/terminal_gif.py dist/terminal.gif
+
+      - name: Commit project tables
+        run: |
+          git add README.md Indonesia.md
+          git diff --cached --quiet && exit 0
+          git -c user.name=arlingkin -c user.email="${{ github.repository_owner_id }}+arlingkin@users.noreply.github.com" commit -m "Sync project tables"
+          git pull --rebase
+          git push
 
       - name: Publish to output branch
         uses: crazy-max/ghaction-github-pages@v4
