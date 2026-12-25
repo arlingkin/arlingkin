@@ -1,88 +1,77 @@
 <div align="center">
 
-<a href="https://arlingkin.vercel.app" target="_blank" rel="noreferrer">
-  <img src="https://arlingkin.vercel.app/icons/og.png" alt="Arlingkin - situs pribadi Arlingga" width="100%">
-</a>
+<a href="https://arlingkin.vercel.app"><img src="https://arlingkin.vercel.app/icons/og.png" alt="Arlingkin - situs pribadi Arlingga" width="100%" /></a>
 
-# Hai 👋 Saya Arlingga
+<h1><img src="assets/icons/hand.svg" width="28" height="28" alt="" />&nbsp; Hai, saya Arlingga</h1>
 
 **Web Development · Frontend · Backend · DevOps · AI Engineering**
 
 *vibe code, tapi tetap pakai akal **manusia***
 
-[![Website](https://img.shields.io/badge/website-arlingkin.vercel.app-d9ff59?style=for-the-badge&labelColor=071433)](https://arlingkin.vercel.app)
-[![Email](https://img.shields.io/badge/email-linggasaja03%40gmail.com-8ee8ff?style=for-the-badge&labelColor=071433)](mailto:linggasaja03@gmail.com)
-[![Read in English](https://img.shields.io/badge/read%20in-English-78a6ff?style=for-the-badge&labelColor=071433)](README.md)
+<a href="https://arlingkin.vercel.app"><img src="https://img.shields.io/badge/website-arlingkin.vercel.app-d9ff59?style=for-the-badge&labelColor=071433" alt="Website" /></a>
+<a href="mailto:linggasaja03@gmail.com"><img src="https://img.shields.io/badge/email-linggasaja03%40gmail.com-8ee8ff?style=for-the-badge&labelColor=071433" alt="Email" /></a>
+<a href="README.md"><img src="https://img.shields.io/badge/read%20in-English-78a6ff?style=for-the-badge&labelColor=071433" alt="Read in English" /></a>
+
+<a href="#about">Tentang</a> &nbsp;·&nbsp; <a href="#projects">Proyek</a> &nbsp;·&nbsp; <a href="#toolbox">Toolbox</a> &nbsp;·&nbsp; <a href="#stats">Statistik</a> &nbsp;·&nbsp; <a href="#contact">Kontak</a>
+
+<img src="https://raw.githubusercontent.com/arlingkin/arlingkin/output/terminal.gif" alt="Terminal animasi berisi daftar repo dan bahasa saya" width="800" />
 
 </div>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/arlingkin/arlingkin/output/terminal.gif" alt="Terminal animasi berisi repo terbaru saya" width="800" />
-</p>
-
 ---
 
-## 👤 Tentang
+<a name="about"></a>
+<h2 align="center"><img src="assets/icons/user.svg" width="22" height="22" alt="" />&nbsp; Tentang</h2>
+
+<div align="center">
 
 | | |
 | :-- | :-- |
-| 🌍 **Domisili** | Indonesia 🇮🇩 |
-| 🚀 **Sedang mengerjakan** | [Proyek sekolah saya](http://nufabase.web.app) |
-| 🧠 **Sedang belajar** | JavaScript, CSS, dan HTML |
-| 👥 **Ingin** | Berkolaborasi membuat website modern |
-| 🎨 **Warna favorit** | Biru 💙 |
+| <img src="assets/icons/location.svg" width="18" height="18" alt="" /> **Domisili** | Indonesia |
+| <img src="assets/icons/school.svg" width="18" height="18" alt="" /> **Sedang mengerjakan** | [Proyek sekolah saya](http://nufabase.web.app) |
+| <img src="assets/icons/brain.svg" width="18" height="18" alt="" /> **Sedang belajar** | JavaScript, CSS, dan HTML |
+| <img src="assets/icons/users.svg" width="18" height="18" alt="" /> **Ingin** | Berkolaborasi membuat website modern |
+| <img src="assets/icons/globe.svg" width="18" height="18" alt="" /> **Organisasi** | [arlingkin-dev](https://github.com/arlingkin-dev) |
+| <img src="assets/icons/palette.svg" width="18" height="18" alt="" /> **Warna favorit** | Biru |
+
+</div>
 
 ---
 
-## 🚀 Proyek unggulan
+<a name="projects"></a>
+<h2 align="center"><img src="assets/icons/rocket.svg" width="22" height="22" alt="" />&nbsp; Proyek</h2>
+
+<div align="center">
 
 | Proyek | Deskripsi | Stack | Demo |
-| :-- | :-- | :-- | :-: |
-| 📝 [**mdstudio**](https://github.com/arlingkin/mdstudio) | Editor dan previewer Markdown di browser, bisa sinkron Drive | `JavaScript` | [↗](https://mdstudios.vercel.app) |
-| 🦀 [**Lontar**](https://github.com/arlingkin/Lontar) | Bahasa pemrograman berbahasa Indonesia dengan sintaks mirip Rust | `Rust` | [↗](https://arlingkin.github.io/Lontar/) |
-| 🌐 [**about**](https://github.com/arlingkin/about) | Situs pribadi saya: belajar ngoding tanpa AI | `HTML` | [↗](https://arlingkin.vercel.app) |
-| 🗺️ [**Webmap**](https://github.com/arlingkin/Webmap) | Pantauan dunia ringan dan langsung di satu peta | `JavaScript` | [↗](https://websmap.vercel.app) |
-| 📊 [**DT**](https://github.com/arlingkin/DT) | Dashboard trading untuk informasi pasar | `HTML` | [↗](https://dashding.vercel.app) |
-| 📱 [**dalim**](https://github.com/arlingkin/dalim) | Aplikasi Android pembatas kuota data | `Kotlin` | – |
+| :-- | :-- | :-: | :-: |
+| [**mdstudio**](https://github.com/arlingkin/mdstudio) | Interpreter, editor, dan previewer Markdown dengan sinkron Drive | `JavaScript` | [Buka](https://mdstudios.vercel.app) |
+| [**Lontar**](https://github.com/arlingkin/Lontar) | Bahasa pemrograman berbahasa Indonesia dengan sintaks mirip Rust | `Rust` | [Buka](https://arlingkin.github.io/Lontar/) |
+| [**about**](https://github.com/arlingkin/about) | Situs pribadi saya: belajar ngoding tanpa AI | `HTML` | [Buka](https://arlingkin.vercel.app) |
+| [**Webmap**](https://github.com/arlingkin/Webmap) | Pantauan dunia ringan dan langsung di satu peta | `JavaScript` | [Buka](https://websmap.vercel.app) |
+| [**DT**](https://github.com/arlingkin/DT) | Dashboard trading untuk informasi pasar | `HTML` | [Buka](https://dashding.vercel.app) |
+| [**dalim**](https://github.com/arlingkin/dalim) | Aplikasi Android pembatas kuota data | `Kotlin` | – |
+| [**androidapp**](https://github.com/arlingkin/androidapp) | Latihan membuat APK Android utuh | `Kotlin` | – |
+| [**Snake-game**](https://github.com/arlingkin/Snake-game) | Snake retro klasik dengan sentuhan modern | `HTML` | – |
+| [**snake-matrix**](https://github.com/arlingkin/snake-matrix) | Snake retro bergaya hacker | `HTML` | – |
+| [**prompting**](https://github.com/arlingkin/prompting) | Kumpulan prompt untuk AI | `Markdown` | – |
+| [**masak**](https://github.com/arlingkin/masak) | Panduan memasak | `Markdown` | – |
+
+</div>
 
 ---
 
-## 🧰 Toolbox
+<a name="toolbox"></a>
+<h2 align="center"><img src="assets/icons/toolbox.svg" width="22" height="22" alt="" />&nbsp; Toolbox</h2>
 
-<p align="center">
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" alt="JavaScript" width="40" height="40" /></a>&nbsp;
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" width="40" height="40" /></a>&nbsp;
-<a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" alt="Python" width="40" height="40" /></a>&nbsp;
-<a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" alt="Java" width="40" height="40" /></a>&nbsp;
-<a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" width="40" height="40" /></a>&nbsp;
-<a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" width="40" height="40" /></a>&nbsp;
-<a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" alt="TailwindCSS" width="40" height="40" /></a>&nbsp;
-<a href="https://nextjs.org/docs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored-dark.svg" alt="NextJs" width="40" height="40" /></a>&nbsp;
-<a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/firebase-colored.svg" alt="Firebase" width="40" height="40" /></a>&nbsp;
-<a href="https://supabase.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/supabase-colored.svg" alt="Supabase" width="40" height="40" /></a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Rust-071433?style=for-the-badge&logo=rust&logoColor=d9ff59" alt="Rust" />
-  <img src="https://img.shields.io/badge/Kotlin-071433?style=for-the-badge&logo=kotlin&logoColor=8ee8ff" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Three.js-071433?style=for-the-badge&logo=threedotjs&logoColor=78a6ff" alt="Three.js" />
-  <img src="https://img.shields.io/badge/Vercel-071433?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-</p>
+<p align="center"><b>Bahasa</b><br /><br /><img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="40" height="40" /> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/html5/html5-original.svg" alt="HTML5" title="HTML5" width="40" height="40" /> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/css3/css3-original.svg" alt="CSS3" title="CSS3" width="40" height="40" /> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40" /> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/java/java-original.svg" alt="Java" title="Java" width="40" height="40" /> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/kotlin/kotlin-original.svg" alt="Kotlin" title="Kotlin" width="40" height="40" /> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/rust/rust-original.svg" alt="Rust" title="Rust" width="40" height="40" /></p>
+<p align="center"><b>Framework dan library</b><br /><br /><img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" title="Tailwind CSS" width="40" height="40" /> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/nextjs/nextjs-original.svg" alt="Next.js" title="Next.js" width="40" height="40" /> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" width="40" height="40" /> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/threejs/threejs-original.svg" alt="Three.js" title="Three.js" width="40" height="40" /></p>
+<p align="center"><b>Platform dan alat</b><br /><br /><img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/firebase/firebase-original.svg" alt="Firebase" title="Firebase" width="40" height="40" /> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/supabase/supabase-original.svg" alt="Supabase" title="Supabase" width="40" height="40" /> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/vercel/vercel-original.svg" alt="Vercel" title="Vercel" width="40" height="40" /> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/android/android-original.svg" alt="Android" title="Android" width="40" height="40" /> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40" /> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" width="40" height="40" /></p>
 
 ---
 
-## 🐍 Ular kontribusi
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arlingkin/arlingkin/output/snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/arlingkin/arlingkin/output/snake.svg" alt="Ular memakan kotak kontribusi hijau saya" width="100%" />
-  </picture>
-</p>
-
----
-
-## 📊 Statistik GitHub
+<a name="stats"></a>
+<h2 align="center"><img src="assets/icons/chart.svg" width="22" height="22" alt="" />&nbsp; Statistik GitHub</h2>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/arlingkin/arlingkin/main/github-metrics.svg" alt="Metrik GitHub" width="100%" />
@@ -95,24 +84,27 @@
 <p align="center">
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Farlingkin&label=Public%20Repos&query=%24.public_repos&color=10b981&style=for-the-badge&logo=github&logoColor=white" alt="Repo publik" />
   <img src="https://img.shields.io/github/followers/arlingkin?label=Followers&style=for-the-badge&color=10b981&logo=github&logoColor=white" alt="Pengikut" />
+  <img src="https://img.shields.io/github/stars/arlingkin?label=Stars&style=for-the-badge&color=10b981&logo=github&logoColor=white" alt="Stars" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arlingkin/arlingkin/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/arlingkin/arlingkin/output/snake.svg" alt="Ular memakan kotak kontribusi hijau saya" width="100%" />
+  </picture>
 </p>
 
 ---
 
-## 🌐 Temui saya di
+<a name="contact"></a>
+<h2 align="center"><img src="assets/icons/share.svg" width="22" height="22" alt="" />&nbsp; Temui saya di</h2>
 
 <p align="center">
-  <a href="https://github.com/arlingkin" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://instagram.com/__lingg4" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://tiktok.com/@arlingkin" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
-  <a href="https://youtube.com/@arlingkin" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-  <a href="https://t.me/arlingkin" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+<a href="https://github.com/arlingkin"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a> <a href="https://instagram.com/__lingg4"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a> <a href="https://tiktok.com/@arlingkin"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a> <a href="https://youtube.com/@arlingkin"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a> <a href="https://t.me/arlingkin"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
 </p>
 
-<div align="center">
+<h3 align="center"><img src="assets/icons/mug.svg" width="18" height="18" alt="" />&nbsp; Dukung saya</h3>
 
-### ☕ Dukung saya
-
-<a href="https://www.buymeacoffee.com/arlingkin" target="_blank" rel="noreferrer"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Traktir kopi" width="150"/></a>
-
-</div>
+<p align="center">
+  <a href="https://www.buymeacoffee.com/arlingkin"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Traktir kopi" width="150" /></a>
+</p>
