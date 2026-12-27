@@ -47,7 +47,7 @@
 
 | Project | What it is | Stack | Last activity | Demo |
 | :-- | :-- | :-: | :-: | :-: |
-| [**about**](https://github.com/arlingkin/about) | My personal site: learning to code without AI | `HTML` | 2026-12-22 | [Open](https://arlingkin.vercel.app) |
+| [**about**](https://github.com/arlingkin/about) | My personal site: learning to code without AI | `HTML` | 2026-12-27 | [Open](https://arlingkin.vercel.app) |
 | [**mdstudio**](https://github.com/arlingkin/mdstudio) | Markdown interpreter, editor and previewer with Drive sync | `JavaScript` | 2026-12-22 | [Open](https://mdstudios.vercel.app) |
 | [**Snake-game**](https://github.com/arlingkin/Snake-game) | Modern take on the classic retro Snake | `HTML` | 2026-12-21 | - |
 | [**prompting**](https://github.com/arlingkin/prompting) | Prompts for working with AI | `Markdown` | 2026-12-21 | - |
