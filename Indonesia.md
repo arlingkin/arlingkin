@@ -47,8 +47,8 @@
 
 | Proyek | Deskripsi | Stack | Aktivitas terakhir | Demo |
 | :-- | :-- | :-: | :-: | :-: |
+| [**mdstudio**](https://github.com/arlingkin/mdstudio) | Interpreter, editor, dan previewer Markdown dengan sinkron Drive | `JavaScript` | 2026-12-31 | [Buka](https://mdstudios.vercel.app) |
 | [**about**](https://github.com/arlingkin/about) | Situs pribadi saya: belajar ngoding tanpa AI | `HTML` | 2026-12-27 | [Buka](https://arlingkin.vercel.app) |
-| [**mdstudio**](https://github.com/arlingkin/mdstudio) | Interpreter, editor, dan previewer Markdown dengan sinkron Drive | `JavaScript` | 2026-12-22 | [Buka](https://mdstudios.vercel.app) |
 | [**Snake-game**](https://github.com/arlingkin/Snake-game) | Snake retro klasik dengan sentuhan modern | `HTML` | 2026-12-21 | - |
 | [**prompting**](https://github.com/arlingkin/prompting) | Kumpulan prompt untuk AI | `Markdown` | 2026-12-21 | - |
 | [**Lontar**](https://github.com/arlingkin/Lontar) | Bahasa pemrograman berbahasa Indonesia dengan sintaks mirip Rust | `Rust` | 2026-12-20 | [Buka](https://arlingkin.github.io/Lontar/) |
